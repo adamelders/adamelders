@@ -17,7 +17,7 @@ I'm a passionate frontend developer specializing in **Angular**, **Typescript**,
 ### 🎮 Hobbies & Interests
 
 - **Video Games:** Avid gamer & indie game developer
-- **Game Development:** Currently learning Unreal Engine
+- **Game Development:** Currently learning Unreal Engine and Unity for building games; developing mods for games
 - **Cars & Racing:** I love modifying and repairing cars, and take part in amateur racing events such as autocross
 - **DIY:** Always building or tinkering with something new, whether that is a woodworking project, electronics, or home maintenance
 
