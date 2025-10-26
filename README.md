@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hi there, I'm Adam Elders 👋
 
-<!--
-**adamelders/adamelders** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 👨‍💻 Senior Frontend Engineer
 
-Here are some ideas to get you started:
+I'm a passionate frontend developer specializing in **Angular**, **Typescript**, **HTML**, and **CSS**. With a strong eye for detail and user experience, I bring designs to life and build scalable, maintainable web applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 💼 Skills & Technologies
+
+- **Frameworks:** Angular, React
+- **Languages:** Typescript, HTML, CSS, TailwindCSS, Sass
+- **UI/UX:** Responsive Design, Accessibility, Performance Optimization
+
+---
+
+### 🎮 Hobbies & Interests
+
+- **Video Games:** Avid gamer & indie game developer
+- **Game Development:** Currently learning Unreal Engine
+- **Cars & Racing:** I love modifying and repairing cars, and take part in amateur racing events such as autocross
+- **DIY:** Always building or tinkering with something new, whether that is a woodworking project, electronics, or home maintenance
+
+---
+
+### 🌐 Connect with me
+
+- [LinkedIn](https://www.linkedin.com/in/adam-elders/)
+
+---
+
+<!-- Add favorite projects/repositories here later -->
